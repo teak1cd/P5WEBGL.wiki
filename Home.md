@@ -2,6 +2,6 @@ Welcome to the P5WEBGL wiki!
 
 #Documentation
 
-Shapes
+Shapes<br/>
 [[Box.js|Box]]
 
