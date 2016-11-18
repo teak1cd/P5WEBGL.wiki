@@ -2,7 +2,7 @@ file: Box.js
 #BoxU,Box
 
 ##BoxU
-inputs: x,y,z,sx,sy,sy,textureID.
+inputs: x,y,z,sx,sy,sy,textureID.<br/>
     +x: x-position.
     +y: y-position.
     +z: z-position.
