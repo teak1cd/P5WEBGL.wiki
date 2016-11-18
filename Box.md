@@ -3,12 +3,23 @@ file: Box.js
 
 ##BoxU
 inputs: x,y,z,sx,sy,sy,textureID.<br/>
-    x: x-position.<br/>
-    y: y-position.<br/>
-    z: z-position.<br/>
-    sx:size-x.<br/>
-    sy:size-y.<br/>
-    sz:size-z.<br/>
-    textureID: index of texture in the levels texture array.<br/>
+<br/>
+    x: x-position, float<br/>
+    y: y-position, float<br/>
+    z: z-position, float<br/>
+    sx:size-x, float<br/>
+    sy:size-y, float<br/>
+    sz:size-z, float<br/>
+    textureID: index of texture in the levels texture array, intager<br/>
 
 ##Box
+inputs: input
+input:list of indexes, uses same inputs in order as BoxU, array.
+
+#####Notes
+this function is designed to be called by the level loader.
+
+
+
+###Description
+when inside the engine.objects array causees the engine to render a box at the defined position with the assigned size.
