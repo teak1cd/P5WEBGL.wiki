@@ -13,7 +13,7 @@ inputs: x,y,z,sx,sy,sy,textureID.<br/>
     textureID: index of texture in the levels texture array, intiger<br/>
 
 ##Box
-inputs: input
+inputs: input<br/>
 input:list of indexes, uses same inputs in order as BoxU, array.
 
 #####Notes
