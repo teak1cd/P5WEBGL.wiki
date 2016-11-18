@@ -3,12 +3,12 @@ file: Box.js
 
 ##BoxU
 inputs: x,y,z,sx,sy,sy,textureID.<br/>
-    +x: x-position.
-    +y: y-position.
-    +z: z-position.
-    +sx:size-x.
-    +sy:size-y.
-    +sz:size-z.
-    +textureID: index of texture in the levels texture array.
+    x: x-position.<br/>
+    y: y-position.<br/>
+    z: z-position.<br/>
+    sx:size-x.<br/>
+    sy:size-y.<br/>
+    sz:size-z.<br/>
+    textureID: index of texture in the levels texture array.<br/>
 
 ##Box
