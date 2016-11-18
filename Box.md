@@ -10,7 +10,7 @@ inputs: x,y,z,sx,sy,sy,textureID.<br/>
     sx:size-x, float<br/>
     sy:size-y, float<br/>
     sz:size-z, float<br/>
-    textureID: index of texture in the levels texture array, intager<br/>
+    textureID: index of texture in the levels texture array, intiger<br/>
 
 ##Box
 inputs: input
@@ -23,3 +23,9 @@ this function is designed to be called by the level loader.
 
 ###Description
 when inside the engine.objects array causees the engine to render a box at the defined position with the assigned size.
+
+
+###Example
+`
+engine.objects.push(new BoxU(0, 0, 0, 100, 100, 100, 0));
+`
